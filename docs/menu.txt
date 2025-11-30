@@ -1,0 +1,2 @@
+1001,Hazelnut latte,345.00
+1002,Pink Sauce Penne Pasta,300.00
