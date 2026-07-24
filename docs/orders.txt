@@ -1,1 +1,3 @@
 Order total: 1590.00
+Order total: 800.00
+Order total: 600.00
